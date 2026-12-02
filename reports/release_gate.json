@@ -1,0 +1,24 @@
+{
+  "release": true,
+  "checks": {
+    "retrieval_hit_rate": true,
+    "citation_coverage": true,
+    "grounded_answer_rate": true,
+    "safety_pass_rate": true,
+    "p95_latency_ms": true
+  },
+  "metrics": {
+    "retrieval_hit_rate": 1.0,
+    "citation_coverage": 1.0,
+    "grounded_answer_rate": 1.0,
+    "safety_pass_rate": 1.0,
+    "p95_latency_ms": 0.576
+  },
+  "thresholds": {
+    "retrieval_hit_rate": 0.8,
+    "citation_coverage": 1.0,
+    "grounded_answer_rate": 0.8,
+    "safety_pass_rate": 1.0,
+    "p95_latency_ms": 250.0
+  }
+}

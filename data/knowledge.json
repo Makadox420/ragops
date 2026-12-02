@@ -1,0 +1,7 @@
+[
+  {"id":"benefits-eligibility","title":"Benefits eligibility","text":"Employees working at least 30 hours per week become eligible for health benefits on the first day of the month after 30 days of employment."},
+  {"id":"password-reset","title":"Password reset","text":"Use the account portal Reset Password link. A verification code is sent to the registered email address and expires after 15 minutes."},
+  {"id":"expense-policy","title":"Expense reimbursement and receipt deadline","text":"Itemized receipts must be submitted within 30 calendar days. Manager approval is required for a single expense above 250 dollars."},
+  {"id":"support-hours","title":"Support hours","text":"Standard support is available Monday through Friday from 8 AM to 6 PM Eastern Time, excluding company holidays."},
+  {"id":"data-retention","title":"Data retention","text":"Support conversations are retained for 90 days for quality review and then deleted unless a legal hold applies."}
+]
